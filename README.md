@@ -1,0 +1,1 @@
+events, contacts, interviews, news
